@@ -5,3 +5,40 @@ input[type=checkbox]{width:auto}summary{cursor:pointer;color:#16574d;margin:12px
 #textRead{white-space:pre-wrap;overflow-wrap:anywhere;max-height:220px;overflow:auto;font:inherit}
 
 nav{display:flex;gap:3px}nav button{flex:1;padding:7px 3px;margin:0}#results details{border-top:1px solid #cad5d0}#results>h2{font-size:24px}#prompt{font:13px/1.5 system-ui}
+
+/* Session 2: AI Resume Match */
+
+#ai-analysis {
+    padding: 15px;
+    margin-top: 15px;
+    border: 1px solid #888;
+    border-radius: 8px;
+}
+
+#ai-analysis label {
+    display: block;
+    margin-top: 10px;
+}
+
+#ai-analysis textarea,
+#ai-analysis select {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+#ai-analyze {
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+}
+
+#ai-output,
+#ai-log {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    max-height: 350px;
+    overflow-y: auto;
+    font-size: 12px;
+}
