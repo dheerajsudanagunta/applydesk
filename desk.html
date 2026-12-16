@@ -5,4 +5,45 @@
 <button id="import">Use page selection</button><button id="compare" class="primary">Compare resume</button></details></section><section id="tailor" hidden><h2>Tailor your resume</h2><label for="prompt">Prompt for this role</label><textarea id="prompt" rows="14" readonly></textarea><button id="copyPrompt">Copy prompt</button></section><section id="apply" hidden><h2>Application details</h2><p id="activeResume"></p><details id="resumeRead" hidden><summary>Check extracted skills and resume text</summary><p id="skillRead"></p><pre id="textRead"></pre></details><label for="resumeFile">Choose the tailored resume for this application</label><input type="file" id="resumeFile" accept=".pdf,.docx,.doc,.txt"><button id="fill" class="primary" disabled>Fill from this resume</button><button id="scan">Rescan form</button><div id="questions"></div><details id="audit"><summary id="auditTitle">Application fields</summary><div id="report"></div></details>
 </section>
 <section id="profile" hidden><form id="editor"><div id="fields"></div><label for="resume">Saved application resume text</label><textarea id="resume" rows="7" placeholder="Paste your resume, keeping one bullet per line"></textarea><label><input id="autoFill" type="checkbox"> Automatically fill supported fields on detected applications using the active resume</label><p>Saved in this browser profile.</p><button class="primary">Save profile</button></form></section>
-<p role="status" id="status"></p></body></html>
+<p role="status" id="status"></p>
+<section id="ai-analysis">
+
+    <h2>AI Resume Match</h2>
+
+    <label for="ai-model">Select AI Model</label>
+
+    <select id="ai-model">
+        <option value="gemini">Gemini Flash</option>
+        <option value="claude">Claude Haiku</option>
+    </select>
+
+    <label for="ai-resume">Resume</label>
+
+    <textarea
+        id="ai-resume"
+        placeholder="Paste resume text"
+        rows="5"
+    ></textarea>
+
+    <label for="ai-jd">Job Description</label>
+
+    <textarea
+        id="ai-jd"
+        placeholder="Paste job description"
+        rows="5"
+    ></textarea>
+
+    <button id="ai-analyze" type="button">
+        Analyze with AI
+    </button>
+
+    <p id="ai-status"></p>
+
+    <pre id="ai-output"></pre>
+
+    <pre id="ai-log"></pre>
+
+</section>
+
+<script src="ai.js"></script>
+</body></html>
