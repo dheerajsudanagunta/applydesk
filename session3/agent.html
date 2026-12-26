@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Apply Desk | Skill agent</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f3;color:#17382f;font:15px/1.5 system-ui}main{max-width:1150px;margin:auto;padding:32px 4%}header,section{display:flex;justify-content:space-between;align-items:center;gap:12px}header{border-bottom:1px solid #cfdad4;padding-bottom:16px}h1{font-size:32px;letter-spacing:-1px;margin:24px 0 16px}h2{margin:0;font-size:19px}article{display:grid;grid-template-columns:2fr 3fr;gap:22px}aside{background:white;border:1px solid #dce4dd;border-radius:16px;padding:22px;min-width:0}input,select,textarea,button{display:block;width:100%;font:inherit;border:1px solid #becdc6;border-radius:8px;padding:10px;background:white;color:inherit}textarea{resize:vertical}label{display:block;font-weight:600;margin:14px 0 5px}small,p{color:#50655d}button{cursor:pointer;font-weight:600;width:auto}button:disabled{opacity:.5;cursor:default}#run{background:#105b49;color:white;width:100%}#result{white-space:pre-wrap;background:#e3f4e9;border-radius:10px;padding:16px}#result:empty{display:none}pre{font:13px/1.55 monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:6px 0}details{padding:14px 0;border-top:1px solid #dde7df}summary{cursor:pointer;font-weight:600}fieldset{border:none;padding:0;margin:0;min-width:0}#status{overflow-wrap:anywhere}@media(max-width:800px){article{display:block}aside{margin-bottom:16px}}
+</style>
+<main><header><strong>Apply Desk &nbsp; / &nbsp; Session 3</strong><small>FastAPI · Chrome extension</small></header>
+<h1>Which skills match?</h1><article><aside><fieldset id="inputs">
+<select id="sample" aria-label="Choose an example"><option>Example 1 · Data engineer</option><option>Example 2 · Platform engineer</option><option>Example 3 · Java developer</option><option>Current posting + saved base resume</option></select>
+<label for="job">Job description</label><textarea id="job" rows="3"></textarea>
+<label for="resume">Resume</label><textarea id="resume" rows="3"></textarea>
+<label for="task">Ask the agent</label><textarea id="task" rows="2"></textarea>
+<label for="model">Model provider</label><select id="model"><option value="gemini">Gemini</option><option value="claude">Claude</option></select>
+<p>The local backend sends your question, skill names and scores to the selected provider. Use fictional examples for published logs.</p>
+<button id="run">Run agent</button></fieldset></aside>
+<aside><section><h2>Agent activity</h2><button id="save" disabled>Download log</button></section>
+<p id="status" role="status">Choose an example and start the backend to begin.</p><div id="result"></div><div id="trace"></div></aside></article></main>
+<script src="../matching.js"></script><script type="module" src="agent.mjs"></script></html>

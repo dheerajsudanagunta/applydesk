@@ -13,8 +13,7 @@
     "default_title": "Apply Desk"
   },
   "optional_host_permissions": [
-    "https://*/*",
-    "http://127.0.0.1:8000/*"
+    "https://*/*"
   ],
   "background": {
     "service_worker": "badge.js"
@@ -24,5 +23,8 @@
     "32": "icons/apply-32.png",
     "48": "icons/apply-48.png",
     "128": "icons/apply-128.png"
-  }
+  },
+  "host_permissions": [
+    "http://127.0.0.1:8000/*"
+  ]
 }

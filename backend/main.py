@@ -181,3 +181,6 @@ def analyze(request: AnalysisRequest):
         generate(),
         media_type="text/event-stream"
     )
+
+from session3_api import attach_agent
+attach_agent(app)

@@ -1,0 +1,8 @@
+RECORDING GUIDE  |  Action  —  Suggested words or captions
+0:00  Show example 1 and both inputs  —  Apply Desk compares a job with a resume using three local tools.
+0:10  Click Run agent  —  The model selects the next available tool. Each call includes the previous messages and results.
+0:25  Expand both reading tools  —  The job asks for Python, SQL and Docker. The resume mentions Python and SQL.
+0:40  Show calculate_skill_match  —  JavaScript divides two matches by three recognized skills, giving 67 percent. Docker is missing.
+0:55  Show final suggestion and Download log  —  The model uses the result to suggest the next step. The exported conversation shows each tool call and result.
+1:10  Open a downloaded JSON in a text editor and show contents, then the README table  —  The repository includes three examples. The last one checks that JavaScript doesn't count as Java.
+Adjust timing to the actual run. Report only what appears on screen.
